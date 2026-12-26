@@ -1,0 +1,5 @@
+fastmcp>=4.2
+playwright>=1.40
+# Optional (Linux/X11 only): OS-level keyboard/mouse for the browser's
+# autofill popup. The server works without it, autofill just has fewer strategies.
+python-xlib>=0.33

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+screenshots/*.png
+HANDOFF_DONE
+USER_TAKEOVER
+*.log
